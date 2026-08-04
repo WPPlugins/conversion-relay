@@ -83,6 +83,7 @@ return array(
     'WPConversionHub\\Sources\\MC4WP' => $baseDir . '/src/Sources/MC4WP.php',
     'WPConversionHub\\Sources\\MailPoet' => $baseDir . '/src/Sources/MailPoet.php',
     'WPConversionHub\\Sources\\Mailster' => $baseDir . '/src/Sources/Mailster.php',
+    'WPConversionHub\\Sources\\Media' => $baseDir . '/src/Sources/Media.php',
     'WPConversionHub\\Sources\\MemberPress' => $baseDir . '/src/Sources/MemberPress.php',
     'WPConversionHub\\Sources\\NinjaForms' => $baseDir . '/src/Sources/NinjaForms.php',
     'WPConversionHub\\Sources\\Oxygen' => $baseDir . '/src/Sources/Oxygen.php',

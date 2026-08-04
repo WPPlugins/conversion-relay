@@ -98,6 +98,7 @@ class ComposerStaticInitcd866ea7803c11578882c22eed13f776
         'WPConversionHub\\Sources\\MC4WP' => __DIR__ . '/../..' . '/src/Sources/MC4WP.php',
         'WPConversionHub\\Sources\\MailPoet' => __DIR__ . '/../..' . '/src/Sources/MailPoet.php',
         'WPConversionHub\\Sources\\Mailster' => __DIR__ . '/../..' . '/src/Sources/Mailster.php',
+        'WPConversionHub\\Sources\\Media' => __DIR__ . '/../..' . '/src/Sources/Media.php',
         'WPConversionHub\\Sources\\MemberPress' => __DIR__ . '/../..' . '/src/Sources/MemberPress.php',
         'WPConversionHub\\Sources\\NinjaForms' => __DIR__ . '/../..' . '/src/Sources/NinjaForms.php',
         'WPConversionHub\\Sources\\Oxygen' => __DIR__ . '/../..' . '/src/Sources/Oxygen.php',

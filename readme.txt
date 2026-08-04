@@ -4,7 +4,7 @@ Tags: conversion tracking, analytics, google analytics, meta pixel, woocommerce
 Requires at least: 6.2
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 0.2.0
+Stable tag: 0.3.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -191,6 +191,13 @@ Yes. Register your own source or destination with `wpch_register_source` /
 
 == Changelog ==
 
+= 0.3.0 =
+* Warn in the admin when the plugin is active but has no destination or no
+  sources enabled, instead of silently sending nothing.
+* New Media source: tracks the first play of each video and audio element.
+* Fathom destination takes an optional event label prefix, so its events stay on
+  their own rows when another tool reports to the same site.
+
 = 0.2.0 =
 * Every destination is now available to every user, with no license checks.
 * Documented all external services in the readme.
@@ -200,6 +207,10 @@ Yes. Register your own source or destination with `wpch_register_source` /
   destinations across analytics and advertising.
 
 == Upgrade Notice ==
+
+= 0.3.0 =
+Adds a warning when nothing is configured, media play tracking, and an optional
+Fathom label prefix.
 
 = 0.2.0 =
 All destinations unlocked and external services documented.
