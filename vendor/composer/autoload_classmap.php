@@ -8,6 +8,7 @@ $baseDir = dirname($vendorDir);
 return array(
     'Composer\\InstalledVersions' => $vendorDir . '/composer/InstalledVersions.php',
     'WPConversionHub\\Admin\\SettingsPage' => $baseDir . '/src/Admin/SettingsPage.php',
+    'WPConversionHub\\Admin\\TagScan' => $baseDir . '/src/Admin/TagScan.php',
     'WPConversionHub\\Cli\\Commands' => $baseDir . '/src/Cli/Commands.php',
     'WPConversionHub\\Destinations\\AbstractDestination' => $baseDir . '/src/Destinations/AbstractDestination.php',
     'WPConversionHub\\Destinations\\Beam' => $baseDir . '/src/Destinations/Beam.php',
@@ -107,6 +108,7 @@ return array(
     'WPConversionHub\\Storage\\IdentityStore' => $baseDir . '/src/Storage/IdentityStore.php',
     'WPConversionHub\\Storage\\Schema' => $baseDir . '/src/Storage/Schema.php',
     'WPConversionHub\\Support\\CheckoutSession' => $baseDir . '/src/Support/CheckoutSession.php',
+    'WPConversionHub\\Support\\EventIdField' => $baseDir . '/src/Support/EventIdField.php',
     'WPConversionHub\\Support\\Hashing' => $baseDir . '/src/Support/Hashing.php',
     'WPConversionHub\\Support\\Identity' => $baseDir . '/src/Support/Identity.php',
     'WPConversionHub\\Support\\Privacy' => $baseDir . '/src/Support/Privacy.php',

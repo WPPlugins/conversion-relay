@@ -23,6 +23,7 @@ class ComposerStaticInitcd866ea7803c11578882c22eed13f776
     public static $classMap = array (
         'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
         'WPConversionHub\\Admin\\SettingsPage' => __DIR__ . '/../..' . '/src/Admin/SettingsPage.php',
+        'WPConversionHub\\Admin\\TagScan' => __DIR__ . '/../..' . '/src/Admin/TagScan.php',
         'WPConversionHub\\Cli\\Commands' => __DIR__ . '/../..' . '/src/Cli/Commands.php',
         'WPConversionHub\\Destinations\\AbstractDestination' => __DIR__ . '/../..' . '/src/Destinations/AbstractDestination.php',
         'WPConversionHub\\Destinations\\Beam' => __DIR__ . '/../..' . '/src/Destinations/Beam.php',
@@ -122,6 +123,7 @@ class ComposerStaticInitcd866ea7803c11578882c22eed13f776
         'WPConversionHub\\Storage\\IdentityStore' => __DIR__ . '/../..' . '/src/Storage/IdentityStore.php',
         'WPConversionHub\\Storage\\Schema' => __DIR__ . '/../..' . '/src/Storage/Schema.php',
         'WPConversionHub\\Support\\CheckoutSession' => __DIR__ . '/../..' . '/src/Support/CheckoutSession.php',
+        'WPConversionHub\\Support\\EventIdField' => __DIR__ . '/../..' . '/src/Support/EventIdField.php',
         'WPConversionHub\\Support\\Hashing' => __DIR__ . '/../..' . '/src/Support/Hashing.php',
         'WPConversionHub\\Support\\Identity' => __DIR__ . '/../..' . '/src/Support/Identity.php',
         'WPConversionHub\\Support\\Privacy' => __DIR__ . '/../..' . '/src/Support/Privacy.php',
