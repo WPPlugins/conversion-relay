@@ -3,7 +3,7 @@
         'name' => 'jgalea/wp-conversion-hub',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '3bf2088515118fdf0c38e049c69cb687b9791d85',
+        'reference' => 'ed85d283934f775d2009d4ec333509b5c8f18f9a',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'jgalea/wp-conversion-hub' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '3bf2088515118fdf0c38e049c69cb687b9791d85',
+            'reference' => 'ed85d283934f775d2009d4ec333509b5c8f18f9a',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
